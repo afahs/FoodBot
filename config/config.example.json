@@ -1,0 +1,110 @@
+{
+  "location": {
+    "name": "Campbell Hall, UC Berkeley",
+    "latitude": 37.8731,
+    "longitude": -122.2571,
+    "max_distance_miles": 2.0,
+    "address": "341 Campbell Hall, University of California, Berkeley, CA 94720"
+  },
+  "slack": {
+    "channel_id": "REPLACE_WITH_SLACK_CHANNEL_ID",
+    "poll_vote_emojis": ["one", "two", "three"],
+    "positive_vote_emoji": "+1",
+    "negative_vote_emoji": "-1"
+  },
+  "schedule": {
+    "timezone": "America/Los_Angeles",
+    "weekly_post_day": "Thursday",
+    "weekly_post_time": "4:40",
+    "monthly_scrape_day_of_month": 1,
+    "monthly_scrape_time": "03:00",
+    "poll_window_minutes": 2,
+    "vote_snapshot_day": "friday",
+    "vote_snapshot_time": "17:00"
+  },
+  "selection": {
+    "weekly_option_count": 3,
+    "accepted_cooldown_size": 4
+  },
+  "filters": {
+    "require_doordash": true,
+    "require_vegetarian": true,
+    "minimum_vegetarian_score": 0.35,
+    "minimum_google_maps_rating": 3.0,
+    "max_price_tier": null,
+    "excluded_cuisines": [],
+    "excluded_chains": [],
+    "exclude_cafes": true,
+    "exclude_ice_cream_shops": true,
+    "exclude_ghost_kitchens": true,
+    "ghost_kitchen_name_terms": [
+      "burger den",
+      "thrive protein bowls",
+      "xenia",
+      "umami express",
+      "f#ck carbs",
+      "f#ck gluten",
+      "tender shack",
+      "cosmic wings",
+      "mrbeast burger",
+      "pardon my cheesesteak",
+      "wow bao",
+      "the meltdown",
+      "melt down",
+      "banda burrito"
+    ],
+    "ghost_kitchen_shared_address_threshold": 5
+  },
+  "refresh": {
+    "manual_only": false,
+    "max_crawl_pages": 400,
+    "seed_urls": [],
+    "archive_text_exports": true,
+    "max_lookups_per_run": 8,
+    "recheck_days": 30
+  },
+  "storage": {
+    "restaurants_json": "data/restaurants.json",
+    "restaurants_pool_json": "data/restaurants_pool.json",
+    "restaurants_text": "data/restaurants_latest.txt",
+    "favorites_json": "data/favorites.json",
+    "runtime_state": "data/runtime_state.json",
+    "selection_history": "data/selection_history.jsonl",
+    "vote_snapshots": "data/vote_snapshots.jsonl",
+    "manual_overrides": "data/manual_overrides.json",
+    "resolver_cache_json": "data/resolver_cache.json",
+    "catalog_db": "data/doordash_catalog.sqlite3",
+    "catalog_artifacts_dir": "data/catalog_artifacts"
+  },
+  "catalog": {
+    "seed_urls": [],
+    "seed_cuisines": [
+      "vegetarian",
+      "vegan",
+      "indian",
+      "thai",
+      "mediterranean",
+      "mexican",
+      "chinese",
+      "japanese",
+      "pizza",
+      "sandwich"
+    ],
+    "max_discovery_pages": 24,
+    "max_store_pages": null,
+    "discovery_scroll_rounds": 14,
+    "discovery_scroll_pause_ms": 1500,
+    "page_timeout_ms": 90000,
+    "settle_timeout_ms": 5000,
+    "concurrent_store_pages": 1,
+    "min_delay_seconds": 1.5,
+    "max_delay_seconds": 3.5,
+    "retry_attempts": 4,
+    "retry_backoff_seconds": 2.0,
+    "retry_backoff_multiplier": 2.0,
+    "browser_executable_path": null,
+    "headless": true,
+    "attempt_exact_address_context": true,
+    "write_html_artifacts": true
+  }
+}

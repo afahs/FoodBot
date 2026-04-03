@@ -1,0 +1,17 @@
+[Unit]
+Description=FoodBot Slack bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Replace with your local checkout path before installing this unit.
+WorkingDirectory=/ABSOLUTE/PATH/TO/FoodBot
+EnvironmentFile=%h/.config/foodbot/foodbot.env
+ExecStart=/ABSOLUTE/PATH/TO/FoodBot/scripts/run_foodbot.sh
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=20
+
+[Install]
+WantedBy=default.target
